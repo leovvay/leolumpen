@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T23:51:47.590432+00:00",
+  "title": "LeoLumpen Design System",
+  "extensions": {
+    "colorMeta": {
+      "warm-dark": {
+        "role": "primary",
+        "displayName": "Warm Dark",
+        "tonalRamp": [
+          "oklch(15% 0.039 55)",
+          "oklch(26% 0.078 55)",
+          "oklch(38% 0.1105 55)",
+          "oklch(49% 0.13 55)",
+          "oklch(61% 0.13 55)",
+          "oklch(72% 0.117 55)",
+          "oklch(84% 0.078 55)",
+          "oklch(95% 0.026 55)"
+        ]
+      },
+      "warm-light": {
+        "role": "primary",
+        "displayName": "Warm Light",
+        "tonalRamp": [
+          "oklch(15% 0.039 55)",
+          "oklch(26% 0.078 55)",
+          "oklch(38% 0.1105 55)",
+          "oklch(49% 0.13 55)",
+          "oklch(61% 0.13 55)",
+          "oklch(72% 0.117 55)",
+          "oklch(84% 0.078 55)",
+          "oklch(95% 0.026 55)"
+        ]
+      },
+      "eclipse-dark": {
+        "role": "primary",
+        "displayName": "Eclipse Dark",
+        "tonalRamp": [
+          "oklch(15% 0.039 295)",
+          "oklch(26% 0.078 295)",
+          "oklch(38% 0.1105 295)",
+          "oklch(49% 0.13 295)",
+          "oklch(61% 0.13 295)",
+          "oklch(72% 0.117 295)",
+          "oklch(84% 0.078 295)",
+          "oklch(95% 0.026 295)"
+        ]
+      },
+      "eclipse-light": {
+        "role": "primary",
+        "displayName": "Eclipse Light",
+        "tonalRamp": [
+          "oklch(15% 0.039 295)",
+          "oklch(26% 0.078 295)",
+          "oklch(38% 0.1105 295)",
+          "oklch(49% 0.13 295)",
+          "oklch(61% 0.13 295)",
+          "oklch(72% 0.117 295)",
+          "oklch(84% 0.078 295)",
+          "oklch(95% 0.026 295)"
+        ]
+      },
+      "surface-dark": {
+        "role": "neutral",
+        "displayName": "Surface Dark",
+        "tonalRamp": [
+          "oklch(15% 0.003 270)",
+          "oklch(26% 0.006 270)",
+          "oklch(38% 0.0085 270)",
+          "oklch(49% 0.01 270)",
+          "oklch(61% 0.01 270)",
+          "oklch(72% 0.009 270)",
+          "oklch(84% 0.006 270)",
+          "oklch(95% 0.002 270)"
+        ]
+      },
+      "surface-light": {
+        "role": "neutral",
+        "displayName": "Surface Light",
+        "tonalRamp": [
+          "oklch(15% 0.003 270)",
+          "oklch(26% 0.006 270)",
+          "oklch(38% 0.0085 270)",
+          "oklch(49% 0.01 270)",
+          "oklch(61% 0.01 270)",
+          "oklch(72% 0.009 270)",
+          "oklch(84% 0.006 270)",
+          "oklch(95% 0.002 270)"
+        ]
+      },
+      "rail-dark": {
+        "role": "neutral",
+        "displayName": "Rail Dark",
+        "tonalRamp": [
+          "oklch(15% 0.003 270)",
+          "oklch(26% 0.006 270)",
+          "oklch(38% 0.0085 270)",
+          "oklch(49% 0.01 270)",
+          "oklch(61% 0.01 270)",
+          "oklch(72% 0.009 270)",
+          "oklch(84% 0.006 270)",
+          "oklch(95% 0.002 270)"
+        ]
+      },
+      "rail-light": {
+        "role": "neutral",
+        "displayName": "Rail Light",
+        "tonalRamp": [
+          "oklch(15% 0.003 270)",
+          "oklch(26% 0.006 270)",
+          "oklch(38% 0.0085 270)",
+          "oklch(49% 0.01 270)",
+          "oklch(61% 0.01 270)",
+          "oklch(72% 0.009 270)",
+          "oklch(84% 0.006 270)",
+          "oklch(95% 0.002 270)"
+        ]
+      },
+      "selection-dark": {
+        "role": "neutral",
+        "displayName": "Selection Dark",
+        "tonalRamp": [
+          "oklch(15% 0.003 270)",
+          "oklch(26% 0.006 270)",
+          "oklch(38% 0.0085 270)",
+          "oklch(49% 0.01 270)",
+          "oklch(61% 0.01 270)",
+          "oklch(72% 0.009 270)",
+          "oklch(84% 0.006 270)",
+          "oklch(95% 0.002 270)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "tonalRamp": [
+          "oklch(15% 0.003 270)",
+          "oklch(26% 0.006 270)",
+          "oklch(38% 0.0085 270)",
+          "oklch(49% 0.01 270)",
+          "oklch(61% 0.01 270)",
+          "oklch(72% 0.009 270)",
+          "oklch(84% 0.006 270)",
+          "oklch(95% 0.002 270)"
+        ]
+      }
+    },
+    "shadows": [
+      {
+        "name": "mode-selection",
+        "value": "0 1px 2px rgba(0,0,0,.12)",
+        "purpose": "Portable approximation of the selected SwiftUI segment shadow."
+      },
+      {
+        "name": "slider-thumb",
+        "value": "0 1px 2.5px rgba(0,0,0,.22)",
+        "purpose": "Portable approximation of the SwiftUI thumb shadow."
+      }
+    ],
+    "motion": [
+      {
+        "name": "pane",
+        "value": "130ms ease-out",
+        "purpose": "Pane opacity transition."
+      },
+      {
+        "name": "control",
+        "value": "200ms ease-out",
+        "purpose": "Mode selection and disclosure transitions."
+      },
+      {
+        "name": "landscape",
+        "value": "400ms ease-out",
+        "purpose": "Mode lighting transition, disabled during direct adjustment and with Reduce Motion."
+      },
+      {
+        "name": "guide-preview",
+        "value": "380ms ease-out",
+        "purpose": "Guide lighting preview, disabled with Reduce Motion."
+      },
+      {
+        "name": "indicator-timeout",
+        "value": "1150ms",
+        "purpose": "Hide transient brightness feedback."
+      }
+    ],
+    "breakpoints": []
+  },
+  "components": [
+    {
+      "name": "Quiet button",
+      "kind": "button",
+      "refersTo": "quiet-button",
+      "description": "Portable illustration of the native hover and pressed treatment.",
+      "html": "<button class=\"ds-quiet\">Quick Controls</button>",
+      "css": ".ds-quiet{font:500 13px system-ui;color:CanvasText;background:transparent;border:0;border-radius:8px;padding:8px 10px}.ds-quiet:hover{background:color-mix(in srgb,CanvasText 6.5%,transparent)}.ds-quiet:active{background:color-mix(in srgb,CanvasText 13%,transparent)}.ds-quiet:focus-visible{outline:2px solid Highlight;outline-offset:2px}.ds-quiet:disabled{opacity:.62}"
+    },
+    {
+      "name": "Mode selector",
+      "kind": "nav",
+      "refersTo": "mode-option",
+      "description": "Light appearance preview of the three named modes. Shipping selection uses SwiftUI state and native symbols.",
+      "html": "<nav class=\"ds-modes\" aria-label=\"Lighting mode\"><button aria-current=\"true\">Standard</button><button>Boost</button><button>Eclipse</button></nav>",
+      "css": ".ds-modes{display:flex;gap:3px;padding:3px;background:rgba(0,0,0,.065);border-radius:11px}.ds-modes button{flex:1;height:37px;border:0;border-radius:8px;font:500 14px system-ui;background:transparent;color:#555}.ds-modes button[aria-current]{background:white;color:#B24416;font-weight:600;box-shadow:0 1px 2px #0000001f}.ds-modes button:hover{background:#00000010}.ds-modes button:focus-visible{outline:2px solid #B24416;outline-offset:1px}"
+    },
+    {
+      "name": "Intensity control",
+      "kind": "input",
+      "description": "Browser range preview. Native implementation provides keyboard adjustment, accessible slider semantics and a custom circular thumb.",
+      "html": "<label class=\"ds-level\">Brightness <span>53%</span><input aria-label=\"Brightness\" type=\"range\" value=\"53\"/></label>",
+      "css": ".ds-level{display:block;font:600 14px system-ui;color:CanvasText}.ds-level span{float:right;color:#B24416;font-variant-numeric:tabular-nums}.ds-level input{display:block;width:100%;margin-top:7px;accent-color:#B24416}.ds-level input:hover{cursor:pointer}.ds-level input:focus-visible{outline:2px solid Highlight;outline-offset:2px}"
+    },
+    {
+      "name": "Keyboard hint",
+      "kind": "custom",
+      "refersTo": "keycap",
+      "description": "Small rounded keyboard label used beside brightness guidance.",
+      "html": "<span class=\"ds-key\">F2</span>",
+      "css": ".ds-key{display:inline-flex;align-items:center;height:20px;padding:0 6px;font:500 11px ui-rounded,system-ui;color:GrayText;background:color-mix(in srgb,CanvasText 5.5%,transparent);border:1px solid color-mix(in srgb,CanvasText 11%,transparent);border-radius:5px}"
+    },
+    {
+      "name": "Scene status",
+      "kind": "chip",
+      "description": "Readable state overlay placed over the landscape. This is informational rather than interactive.",
+      "html": "<span class=\"ds-status\">1.45× gain</span>",
+      "css": ".ds-status{display:inline-flex;align-items:center;height:27px;padding:0 10px;color:white;background:rgba(0,0,0,.54);border-radius:999px;font:600 12px system-ui;font-variant-numeric:tabular-nums}"
+    }
+  ],
+  "narrative": {
+    "northStar": "A lake in three kinds of light",
+    "overview": "An alpine lake gives brightness a visible character. Layered mountains, a changing sky and reflected sunlight distinguish Standard, Boost and Eclipse. Quiet native controls keep the landscape prominent while making the current mode, intensity and way back to standard brightness easy to find.",
+    "keyCharacteristics": [
+      "A single landscape shared by the main window and Quick Controls.",
+      "Apricot for ordinary and extended light, violet for Eclipse.",
+      "Adaptive neutral surfaces, compact typography and restrained depth."
+    ],
+    "rules": [
+      {
+        "name": "The Same Valley Rule",
+        "body": "Change the light and celestial position while preserving the landscape geometry across modes.",
+        "section": "colors"
+      },
+      {
+        "name": "The Quiet Chrome Rule",
+        "body": "Keep the surrounding controls neutral and reserve the mode accent for selection and intensity.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do pair mode colors with readable labels, symbols and selection state.",
+      "Do reuse the same lighting controls in the window and popover.",
+      "Do use native semantic text colors and system controls where available.",
+      "Do honor Reduce Motion and keep the landscape idle between interactions."
+    ],
+    "donts": [
+      "Don’t animate the landscape continuously.",
+      "Don’t replace the terrain with stock photography or unrelated artwork.",
+      "Don’t spread landscape colors across every settings surface.",
+      "Don’t hide the standard-brightness action behind secondary navigation."
+    ]
+  }
+}

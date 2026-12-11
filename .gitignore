@@ -1,0 +1,8 @@
+/build/
+/DerivedData/
+/LeoLumpen.xcodeproj/
+.DS_Store
+*.xcuserstate
+xcuserdata/
+
+/docs/local/
